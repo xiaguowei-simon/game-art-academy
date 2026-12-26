@@ -1,0 +1,27 @@
+{
+  "name": "Game Art Academy｜电子游戏历史与艺术学院",
+  "short_name": "Game Art Academy",
+  "description": "从像素时代到开放世界，重新认识电子游戏。面向零基础爱好者的电子游戏历史、经典作品、制作人、设计与产业数字博物馆。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#080A10",
+  "theme_color": "#080A10",
+  "lang": "zh-CN",
+  "categories": ["education", "books", "entertainment"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
