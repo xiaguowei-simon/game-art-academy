@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'gaa-museum-v1';
+const CACHE_VERSION = 'gaa-museum-v2';
 const PRECACHE_ASSETS = [
   './',
   './index.html',

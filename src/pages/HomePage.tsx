@@ -303,7 +303,7 @@ export const HomePage: React.FC = () => {
         <div
           style={{
             display: 'grid',
-            gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))',
+            gridTemplateColumns: 'repeat(auto-fit, minmax(min(260px, 100%), 1fr))',
             gap: 14,
             marginTop: 18,
           }}
@@ -377,7 +377,7 @@ export const HomePage: React.FC = () => {
           <div
             style={{
               display: 'grid',
-              gridTemplateColumns: 'repeat(auto-fit, minmax(150px, 1fr))',
+              gridTemplateColumns: 'repeat(auto-fit, minmax(min(130px, 100%), 1fr))',
               gap: 10,
               marginBottom: recent.length > 0 ? 18 : 0,
             }}
